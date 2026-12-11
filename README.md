@@ -83,15 +83,22 @@ Explore my work and projects:
   </a>
 </p>
 
+
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=farbodtf&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" />
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=farbodtf&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"
+    alt="Farbod's GitHub Stats"
+    height="180"
+  />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=farbodtf&layout=compact&theme=tokyonight&hide_border=true"
+    alt="Top Languages"
+    height="180"
+  />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=farbodtf&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-</p>
 
 ## 🎓 Teaching & Knowledge Sharing
 
