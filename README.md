@@ -14,7 +14,7 @@
 <p align="center">
   <a href="https://farbodtf.ir">Portfolio</a> ·
   <a href="https://github.com/farbodtf">GitHub</a> ·
-  <a href="https://www.linkedin.com/in/farbod-taherifard-21b480204/">LinkedIn</a> ·
+  <a href="https://www.linkedin.com/in/farbodtaherifard/">LinkedIn</a> ·
   <a href="mailto:farbod.taherifard@gmail.com">Email</a>
 </p>
 
@@ -101,7 +101,7 @@ I enjoy turning complex technical concepts into clear, practical lessons and hel
 
 - 🌐 Website: [farbodtf.ir](https://farbodtf.ir)
 - 💻 GitHub: [@farbodtf](https://github.com/farbodtf)
-- 💼 LinkedIn: [Connect with me](https://www.linkedin.com/in/farbod-taherifard-21b480204/)
+- 💼 LinkedIn: [Connect with me](https://www.linkedin.com/in/farbodtaherifard/)
 - 📫 Email: [farbod.taherifard@gmail.com](mailto:farbod.taherifard@gmail.com)
 
 ---
